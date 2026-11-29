@@ -6,7 +6,7 @@
 # Galaxy S26+ (Exynos 2600) (One UI 9.5 Beta)
 # Keep the tested S947B release pinned so framework/display behaviour is
 # reproducible instead of silently moving with monthly FUS updates.
-SOURCE_FIRMWARE="SM-S947B/EUX/350330051234562"
+SOURCE_FIRMWARE="SM-S741B/EUX/350330051234562"
 SOURCE_FIRMWARE_VERSION=""
 SOURCE_EXTRA_FIRMWARES=()
 SOURCE_PLATFORM_SDK_VERSION=37
