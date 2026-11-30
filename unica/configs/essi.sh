@@ -52,7 +52,7 @@ SOURCE_DVFSAPP_CONFIG_DVFS_POLICY_FILENAME="dvfs_policy_default"
 # The S947B donor's ssrm.jar and floating_feature.xml use the M2S policy
 # literal. Keep this in sync with the actual source framework so the DVFS
 # patch can replace it with the target y2s policy.
-SOURCE_DVFSAPP_CONFIG_SSRM_POLICY_FILENAME="siop_m2s_s5e9965"
+SOURCE_DVFSAPP_CONFIG_SSRM_POLICY_FILENAME="siop_r14s_s5e9955"
 SOURCE_FINGERPRINT_CONFIG_SENSOR="google_touch_display_ultrasonic"
 SOURCE_LCD_CONFIG_COLOR_WEAKNESS_SOLUTION="3"
 SOURCE_LCD_CONFIG_CONTROL_AUTO_BRIGHTNESS="5"
